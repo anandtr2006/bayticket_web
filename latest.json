@@ -1,8 +1,8 @@
 {
-  "code": 23,
-  "name": "0.23",
-  "notes": "Balloons fly well above the wires, and whoever you bump into has something to say",
-  "apk": "BayTicket-v0.23.apk",
-  "size": 2001398,
-  "sha256": "4c2047d8b9208f68ec7627f4016840a3057ef61eb13c397161c4a53e1fef3377"
+  "code": 24,
+  "name": "0.24",
+  "notes": "Choose your starting station, see the country change, and pick your way at junctions",
+  "apk": "BayTicket-v0.24.apk",
+  "size": 2017845,
+  "sha256": "4c39f325bc26218dd1454a4a7022a6ebef9a21b93b51451a813e4f6184188ced"
 }
