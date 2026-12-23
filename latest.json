@@ -1,8 +1,8 @@
 {
-  "code": 19,
-  "name": "0.19",
-  "notes": "Take the controls of an empty engine and drive a train, from level 2",
-  "apk": "BayTicket-v0.19.apk",
+  "code": 20,
+  "name": "0.20",
+  "notes": "Arms, balloon grip and passing trains fixed",
+  "apk": "BayTicket-v0.20.apk",
   "size": 1984829,
-  "sha256": "7ef71d3b88d92cbe921b2801f965736214466632f79e45bacfaddc0334d1f70f"
+  "sha256": "df44365050b56a264da7a23351a31da3cd9e8f6fc2c556364af2701f1884aa30"
 }
