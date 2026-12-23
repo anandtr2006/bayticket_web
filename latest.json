@@ -1,8 +1,8 @@
 {
-  "code": 20,
-  "name": "0.20",
-  "notes": "Arms, balloon grip and passing trains fixed",
-  "apk": "BayTicket-v0.20.apk",
-  "size": 1984829,
-  "sha256": "df44365050b56a264da7a23351a31da3cd9e8f6fc2c556364af2701f1884aa30"
+  "code": 21,
+  "name": "0.21",
+  "notes": "New Freeze button: stop time for five seconds while you run on",
+  "apk": "BayTicket-v0.21.apk",
+  "size": 1988989,
+  "sha256": "3ab0f22298f4619414be63834063cf7d602d3e74a286310edf6f0f0e1e672175"
 }
