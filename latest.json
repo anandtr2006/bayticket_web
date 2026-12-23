@@ -1,8 +1,8 @@
 {
-  "code": 24,
-  "name": "0.24",
-  "notes": "Choose your starting station, see the country change, and pick your way at junctions",
-  "apk": "BayTicket-v0.24.apk",
-  "size": 2017845,
-  "sha256": "4c39f325bc26218dd1454a4a7022a6ebef9a21b93b51451a813e4f6184188ced"
+  "code": 25,
+  "name": "0.25",
+  "notes": "Get off your train at any platform, or drive on to the next station",
+  "apk": "BayTicket-v0.25.apk",
+  "size": 2021941,
+  "sha256": "2cfb305b23cbecbf891da74c49ecd9e2b7b061359820a8f8725993be02c0b79f"
 }
