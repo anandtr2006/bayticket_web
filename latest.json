@@ -1,8 +1,8 @@
 {
-  "code": 14,
-  "name": "0.14",
-  "notes": "Smaller shop button, and swipes now work everywhere",
-  "apk": "BayTicket-v0.14.apk",
+  "code": 15,
+  "name": "0.15",
+  "notes": "Clear view ahead: a slim strip of icons instead of text at the top",
+  "apk": "BayTicket-v0.15.apk",
   "size": 2021717,
-  "sha256": "7dd11a80b51244ece51ddee6d8633552af6448f52782071a9b58f7070660b97c"
+  "sha256": "965aeb1cb92c9957a392a0dd74ffe6ca5c44d0f874c3b9c3d2d54f8a9f37e1c5"
 }
