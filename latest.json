@@ -1,8 +1,8 @@
 {
-  "code": 18,
-  "name": "0.18",
-  "notes": "Climb the foot overbridge and jump through the hole onto the train",
-  "apk": "BayTicket-v0.18.apk",
-  "size": 1968321,
-  "sha256": "7d43e9e64a4e5fb03fb08233ff205399a5f2db5c96d17a7e66a7c57d818211f1"
+  "code": 19,
+  "name": "0.19",
+  "notes": "Take the controls of an empty engine and drive a train, from level 2",
+  "apk": "BayTicket-v0.19.apk",
+  "size": 1984829,
+  "sha256": "7ef71d3b88d92cbe921b2801f965736214466632f79e45bacfaddc0334d1f70f"
 }
