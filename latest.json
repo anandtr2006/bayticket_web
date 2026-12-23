@@ -1,8 +1,8 @@
 {
-  "code": 15,
-  "name": "0.15",
-  "notes": "Clear view ahead: a slim strip of icons instead of text at the top",
-  "apk": "BayTicket-v0.15.apk",
-  "size": 2021717,
-  "sha256": "965aeb1cb92c9957a392a0dd74ffe6ca5c44d0f874c3b9c3d2d54f8a9f37e1c5"
+  "code": 16,
+  "name": "0.16",
+  "notes": "Tracks now run past the platforms, ramps lead to the tracks and train roofs, and he holds his balloons properly.",
+  "apk": "BayTicket-v0.16.apk",
+  "size": 2025813,
+  "sha256": "e0e9d382af502f00e1a45603d8e6333366c10c4b232befaad6ccaf0658bd1be1"
 }
