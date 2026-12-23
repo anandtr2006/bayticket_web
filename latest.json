@@ -1,8 +1,8 @@
 {
-  "code": 13,
-  "name": "0.13",
-  "notes": "Test update: same game as 0.12, delivered from inside the app",
-  "apk": "BayTicket-v0.13.apk",
+  "code": 14,
+  "name": "0.14",
+  "notes": "Smaller shop button, and swipes now work everywhere",
+  "apk": "BayTicket-v0.14.apk",
   "size": 2021717,
-  "sha256": "0ec406f5e20d27626192d5889595612bc8bad9c465f050a867b2a5b36cc4f8f1"
+  "sha256": "7dd11a80b51244ece51ddee6d8633552af6448f52782071a9b58f7070660b97c"
 }
