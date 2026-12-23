@@ -1,8 +1,8 @@
 {
-  "code": 21,
-  "name": "0.21",
-  "notes": "New Freeze button: stop time for five seconds while you run on",
-  "apk": "BayTicket-v0.21.apk",
-  "size": 1988989,
-  "sha256": "3ab0f22298f4619414be63834063cf7d602d3e74a286310edf6f0f0e1e672175"
+  "code": 22,
+  "name": "0.22",
+  "notes": "People at stations move and talk, with escalators, live train boards and new floors",
+  "apk": "BayTicket-v0.22.apk",
+  "size": 1997241,
+  "sha256": "83812d8025c16b0145f34ddd4828146176ce1fc70259035332d65b184fda2a54"
 }
