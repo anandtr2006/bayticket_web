@@ -1,8 +1,8 @@
 {
-  "code": 17,
-  "name": "0.17",
-  "notes": "The whole game is now in English",
-  "apk": "BayTicket-v0.17.apk",
-  "size": 1964225,
-  "sha256": "80f2692839c9ceb26f4b6b0bb693620fc62c183dffa3a29b4fb1715fc574022f"
+  "code": 18,
+  "name": "0.18",
+  "notes": "Climb the foot overbridge and jump through the hole onto the train",
+  "apk": "BayTicket-v0.18.apk",
+  "size": 1968321,
+  "sha256": "7d43e9e64a4e5fb03fb08233ff205399a5f2db5c96d17a7e66a7c57d818211f1"
 }
