@@ -1,8 +1,8 @@
 {
-  "code": 28,
-  "name": "0.28",
-  "notes": "Packed stations, goods loaded and unloaded, and animals that may charge",
-  "apk": "BayTicket-v0.28.apk",
-  "size": 2034351,
-  "sha256": "a32b458e6bf1ad99470ea9f478e3854def10859ed2f3fab5c73a3bd25ce6a308"
+  "code": 29,
+  "name": "0.29",
+  "notes": "Day turns to night: lit stations, train headlights, moon and stars",
+  "apk": "BayTicket-v0.29.apk",
+  "size": 2038508,
+  "sha256": "1a978e58150ca9a6e7eb082d63890fc56530146f434b5ca9bdccda3631324998"
 }
