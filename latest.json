@@ -1,8 +1,8 @@
 {
-  "code": 27,
-  "name": "0.27",
-  "notes": "Livelier: animals and track workers move, and more people are on the move",
-  "apk": "BayTicket-v0.27.apk",
-  "size": 2030193,
-  "sha256": "db5b1ae6f9c758fec35bd58ae9179ef51f14864eb4f8554285fabbf2746001b8"
+  "code": 28,
+  "name": "0.28",
+  "notes": "Packed stations, goods loaded and unloaded, and animals that may charge",
+  "apk": "BayTicket-v0.28.apk",
+  "size": 2034351,
+  "sha256": "a32b458e6bf1ad99470ea9f478e3854def10859ed2f3fab5c73a3bd25ce6a308"
 }
