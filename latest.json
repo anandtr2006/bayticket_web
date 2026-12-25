@@ -1,8 +1,8 @@
 {
-  "code": 26,
-  "name": "0.26",
-  "notes": "Busier platforms: people hurry across your path, so save your Freeze",
-  "apk": "BayTicket-v0.26.apk",
-  "size": 2026097,
-  "sha256": "c8ece566a3a115e22ce2fa6c740ffa83feabb82c5c2d3295f7b799b34afe8587"
+  "code": 27,
+  "name": "0.27",
+  "notes": "Livelier: animals and track workers move, and more people are on the move",
+  "apk": "BayTicket-v0.27.apk",
+  "size": 2030193,
+  "sha256": "db5b1ae6f9c758fec35bd58ae9179ef51f14864eb4f8554285fabbf2746001b8"
 }
