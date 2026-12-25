@@ -1,8 +1,8 @@
 {
-  "code": 32,
-  "name": "0.32",
-  "notes": "New realistic look: real light and shadow, a new station, new people and trains",
-  "apk": "BayTicket-v0.32.apk",
-  "size": 2522162,
-  "sha256": "9e58ffdc7e240d7a5fe547deb650c9563aa34e3761a63071b4825c124011939d"
+  "code": 33,
+  "name": "0.33",
+  "notes": "People stand all over the platform, not in a line by the train",
+  "apk": "BayTicket-v0.33.apk",
+  "size": 2526258,
+  "sha256": "16c874ec624c967e7e46cf37dca429991902c513976596ab09b5f75aaa6cecdd"
 }
