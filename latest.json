@@ -1,8 +1,8 @@
 {
-  "code": 30,
-  "name": "0.30",
-  "notes": "Cows and goats move properly, fuller platforms, and people who ignore you",
-  "apk": "BayTicket-v0.30.apk",
-  "size": 2042604,
-  "sha256": "03f0ca79b1a1fa568212b703b00e8fe82ab83657d135d3cf9dca0c110aa6dc89"
+  "code": 32,
+  "name": "0.32",
+  "notes": "New realistic look: real light and shadow, a new station, new people and trains",
+  "apk": "BayTicket-v0.32.apk",
+  "size": 2522162,
+  "sha256": "9e58ffdc7e240d7a5fe547deb650c9563aa34e3761a63071b4825c124011939d"
 }
