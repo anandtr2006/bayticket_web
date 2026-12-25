@@ -1,8 +1,8 @@
 {
-  "code": 29,
-  "name": "0.29",
-  "notes": "Day turns to night: lit stations, train headlights, moon and stars",
-  "apk": "BayTicket-v0.29.apk",
-  "size": 2038508,
-  "sha256": "1a978e58150ca9a6e7eb082d63890fc56530146f434b5ca9bdccda3631324998"
+  "code": 30,
+  "name": "0.30",
+  "notes": "Cows and goats move properly, fuller platforms, and people who ignore you",
+  "apk": "BayTicket-v0.30.apk",
+  "size": 2042604,
+  "sha256": "03f0ca79b1a1fa568212b703b00e8fe82ab83657d135d3cf9dca0c110aa6dc89"
 }
