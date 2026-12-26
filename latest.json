@@ -1,8 +1,8 @@
 {
-  "code": 33,
-  "name": "0.33",
-  "notes": "People stand all over the platform, not in a line by the train",
-  "apk": "BayTicket-v0.33.apk",
+  "code": 34,
+  "name": "0.34",
+  "notes": "The whole train shows behind him when he is caught",
+  "apk": "BayTicket-v0.34.apk",
   "size": 2526258,
-  "sha256": "16c874ec624c967e7e46cf37dca429991902c513976596ab09b5f75aaa6cecdd"
+  "sha256": "876ad83ccae4938658dcd4e23b61fdb810b6d338df2292aa939eed880097856b"
 }
