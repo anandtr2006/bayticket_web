@@ -1,8 +1,8 @@
 {
-  "code": 34,
-  "name": "0.34",
-  "notes": "The whole train shows behind him when he is caught",
-  "apk": "BayTicket-v0.34.apk",
-  "size": 2526258,
-  "sha256": "876ad83ccae4938658dcd4e23b61fdb810b6d338df2292aa939eed880097856b"
+  "code": 35,
+  "name": "0.35",
+  "notes": "Get into a train by its side door, run along the coach and get off at another platform",
+  "apk": "BayTicket-v0.35.apk",
+  "size": 2538667,
+  "sha256": "91bf90e05d318492a6b755438ce0bf8a003c481f724f89ff10437ac730f5ced1"
 }
